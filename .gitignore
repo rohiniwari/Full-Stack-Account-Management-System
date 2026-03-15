@@ -1,0 +1,29 @@
+
+# Dependencies
+node_modules/
+*.log
+
+# Environment
+.env
+.env.local
+
+# Vite
+dist/
+frontend/dist
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Backend
+backend/node_modules/
+backend/package-lock.json
+
+# Frontend
+frontend/node_modules/
+frontend/package-lock.json
+
